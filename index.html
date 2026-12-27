@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EstruturaPro — Infraestrutura para Eventos</title>
+  <title>Cimar Eventos — Estruturas para Eventos em Fortaleza</title>
+  <meta name="description" content="Cimar Eventos: palcos, coberturas, arquibancadas e estruturas para eventos em Fortaleza e Região Metropolitana. Conheça nossas soluções e solicite um orçamento." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
@@ -43,19 +44,7 @@
 
     /* ── UTILITIES ─────────────────────────────────────────── */
     .container { max-width: var(--max); margin: 0 auto; padding: 0 32px; }
-    .badge {
-      display: inline-block;
-      font-family: var(--font-h);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: .18em;
-      text-transform: uppercase;
-      color: var(--accent);
-      border: 1px solid var(--accent);
-      border-radius: 2px;
-      padding: 4px 12px;
-      margin-bottom: 20px;
-    }
+  
     .section-title {
       font-family: var(--font-h);
       font-size: clamp(38px, 5vw, 62px);
@@ -491,34 +480,6 @@
       margin: 16px auto 0;
     }
 
-    /* Client logos */
-    .logos-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      margin-bottom: 80px;
-    }
-    .logo-box {
-      flex: 1 1 160px;
-      height: 80px;
-      
-      border: 1px solid var(--steel);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: var(--font-h);
-      font-size: 11px;
-      letter-spacing: .12em;
-      text-transform: uppercase;
-      color: var(--ash);
-      transition: background var(--transition), border-color var(--transition);
-
-          background: #1a2e40;
-    object-fit: contain;
-    padding: 2px;
-    }
-    .logo-box:hover { background: var(--steel); border-color: var(--ash); }
-
     /* Gallery */
     .gallery-grid {
       display: grid;
@@ -937,26 +898,61 @@
 
     }
   </style>
+  <link rel="stylesheet" href="assets/site-light.css" />
+  <link rel="stylesheet" href="assets/hero-v5.css" />
+  <link rel="canonical" href="https://cimar.vercel.app/index.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Cimar Eventos" />
+  <meta property="og:title" content="Cimar Eventos — Estruturas para Eventos em Fortaleza" />
+  <meta property="og:description" content="Cimar Eventos: palcos, coberturas, arquibancadas e estruturas para eventos em Fortaleza e Região Metropolitana. Conheça nossas soluções e solicite um orçamento." />
+  <meta property="og:url" content="https://cimar.vercel.app/index.html" />
+  <meta property="og:image" content="https://cimar.vercel.app/PalcoHoriFolia.jpeg" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://cimar.vercel.app/index.html#empresa",
+      "name": "Cimar Eventos",
+      "url": "https://cimar.vercel.app/index.html",
+      "telephone": "+55 85 98148-8448",
+      "email": "contato@cimareventos.com.br",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Fortaleza"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Região Metropolitana de Fortaleza"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
-  <!-- ══ NAVBAR ══════════════════════════════════════════════ -->
-  <nav id="navbar">
+  <!-- ══ CABEÇALHO / IDENTIDADE CIMAR ══ -->
+  <nav id="navbar" aria-label="Navegação principal">
     <div class="container">
       <div class="nav-inner">
-         <img class="logosite" src="ogatomemurdeu.png" alt="FALTA O SEOOO">
-        <ul class="nav-links">
-          <li><a href="#solutions">Soluções</a></li>
-          <li><a href="#portfolio">Portfólio</a></li>
-          <li><a href="#regional">Cobertura</a></li>
-          <li><a href="#cta-banner">Contato</a></li>
-        </ul>
-        <div class="nav-cta">
-          <a href="tel:+5585981488448" class="btn btn-outline" style="padding:10px 20px;font-size:13px;">📞 (85) 98148-8448</a>
-          <a href="https://wa.me/5585981488448?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site!%20%0AGostaria%20de%20fazer%20um%20or%C3%A7amento!" class="btn btn-amber" style="padding:10px 20px;font-size:13px;">WhatsApp</a>
+        <div class="nav-side nav-side--left">
+          <a class="nav-link" href="#solutions">Soluções</a>
+          <a class="nav-link" href="#portfolio">Portfólio</a>
         </div>
-        <!-- Hamburguer mobile -->
-        <button class="hamburger" id="hamburger" aria-label="Abrir menu">
+        <a class="brand-mark" href="index.html" aria-label="Cimar Eventos — Página inicial">
+          <img class="logosite" src="img/logo-cimar-fundo-claro.svg" alt="Cimar Eventos" width="804" height="310" />
+        </a>
+        <div class="nav-side nav-side--right">
+          <a class="nav-link" href="#regional">Cobertura</a>
+          <a class="nav-link" href="#cta-banner">Contato</a>
+          <a class="btn btn-amber nav-contact" href="https://wa.me/5585981488448?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site!%20%0AGostaria%20de%20fazer%20um%20or%C3%A7amento!">Pedir orçamento</a>
+        </div>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -978,25 +974,55 @@
     </div>
   </div>
 
-  <!-- ══ HERO ════════════════════════════════════════════════ -->
-  <section id="hero">
-    <div class="hero-placeholder">
-      <img id="img111" class="img-label" src="img/ArquibancadasFade.png" alt="Descrição da arquibancada">
-    </div>
-    <div class="hero-overlay"></div>
-    <div class="hero-accent"></div>
-
-    <div class="container">
-      <div class="hero-content">
-        <div class="badge">Infraestrutura Profissional para Eventos</div>
-        <h1>Estruturas Completas:<br/><em>Segurança e Agilidade</em><br/>da Montagem ao Desmonte.</h1>
-        <p class="hero-sub">Toldos, palcos, arquibancadas e grades de contenção para eventos de pequeno, médio e grande porte.</p>
+  <!-- ══ HERO — CARROSSEL DE ESTRUTURAS ═════════════════════ -->
+  <section id="hero" class="hero-v3" aria-label="Estruturas da Cimar Eventos">
+    <div class="container hero-v3-inner">
+      <div class="hero-content hero-v3-copy">
+        <h1>Alugue a estrutura <em>ideal para o seu</em> evento conosco.</h1>
+        <p class="hero-sub">Tendas, coberturas, palcos e arquibancadas com segurança, qualidade e a experiência de quem realiza eventos de todos os portes.</p>
         <div class="hero-btns">
-          <a href="https://wa.me/5585981488448?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site!%20%0AGostaria%20de%20fazer%20um%20or%C3%A7amento!" class="btn btn-amber">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            Falar com Consultor no WhatsApp
+          <a class="btn btn-amber" href="https://wa.me/5585981488448?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site!%20%0AGostaria%20de%20fazer%20um%20or%C3%A7amento!" aria-label="Pedir orçamento pelo WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/></svg>
+            Pedir orçamento <span aria-hidden="true">›</span>
           </a>
-          <a href="#cta-banner" class="btn btn-outline">Solicitar Orçamento Rápido</a>
+          <a class="btn btn-outline hero-secondary-btn" href="#solutions">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg>
+            Conhecer soluções
+          </a>
+        </div>
+      </div>
+      <div class="hero-v3-visual" aria-roledescription="carrossel" aria-label="Galeria de estruturas para eventos">
+        <div class="hero-v3-carousel" id="heroCarousel">
+          <div class="hero-v6-track">
+          <article class="hero-v3-slide is-active" data-slide>
+            <img src="Coberturas.svg" alt="Tendas brancas e coberturas para eventos ao ar livre" fetchpriority="high">
+            <div class="hero-v3-slide-caption"><span class="hero-v3-slide-icon" aria-hidden="true">⌂</span><span><strong>Tendas e coberturas</strong><small>Proteção, conforto e versatilidade para o seu evento.</small></span></div>
+          </article>
+          <article class="hero-v3-slide is-next" data-slide>
+            <img src="PalcoHoriFolia.jpeg" alt="Palco metálico com cobertura montado para festival" loading="eager">
+            <div class="hero-v3-slide-caption"><span class="hero-v3-slide-icon" aria-hidden="true">▥</span><span><strong>Palcos e estruturas</strong><small>Montagem planejada para shows e festivais.</small></span></div>
+          </article>
+          <article class="hero-v3-slide is-far" data-slide>
+            <img src="arquibancadas.jpeg" alt="Estrutura metálica de arquibancada com cobertura" loading="eager">
+            <div class="hero-v3-slide-caption"><span class="hero-v3-slide-icon" aria-hidden="true">▤</span><span><strong>Arquibancadas</strong><small>Organização e conforto para seu público.</small></span></div>
+          </article>
+          <article class="hero-v3-slide is-prev" data-slide>
+            <img src="img/BloquinhoGoxtoso.jpg" alt="Estrutura metálica de grande palco em evento" loading="eager">
+            <div class="hero-v3-slide-caption"><span class="hero-v3-slide-icon" aria-hidden="true">▦</span><span><strong>Estruturas para eventos</strong><small>Projetos completos, do início ao fim.</small></span></div>
+          </article>
+          </div>
+          <button class="hero-v3-arrow hero-v3-arrow--prev" id="heroPrev" type="button" aria-label="Imagem anterior">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <button class="hero-v3-arrow hero-v3-arrow--next" id="heroNext" type="button" aria-label="Próxima imagem">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+        <div class="hero-v3-dots" id="heroDots" aria-label="Selecione uma imagem">
+          <button type="button" class="is-current" aria-label="Ver imagem 1" aria-current="true" data-index="0"></button>
+          <button type="button" aria-label="Ver imagem 2" data-index="1"></button>
+          <button type="button" aria-label="Ver imagem 3" data-index="2"></button>
+          <button type="button" aria-label="Ver imagem 4" data-index="3"></button>
         </div>
       </div>
     </div>
@@ -1010,16 +1036,12 @@
         <div class="stat-label">Eventos Realizados</div>
       </div>
       <div class="stat-item fade-up delay-1">
-        <div class="stat-num">12+</div>
+        <div class="stat-num">20+</div>
         <div class="stat-label">Anos de Mercado</div>
       </div>
       <div class="stat-item fade-up delay-2">
         <div class="stat-num">100%</div>
         <div class="stat-label">Pontuais na Entrega</div>
-      </div>
-      <div class="stat-item fade-up delay-3">
-        <div class="stat-num">ART</div>
-        <div class="stat-label">Engenheiro Responsável</div>
       </div>
     </div>
   </section>
@@ -1029,50 +1051,49 @@
     <div class="container">
       <div class="solutions-header">
         <div>
-          <div class="badge">O que oferecemos</div>
-          <h2 class="section-title">Nossas<br/><span class="amber">Soluções</span></h2>
+          <h2 class="section-title">Nossas <span class="amber">Soluções</span></h2>
         </div>
         <p style="max-width:320px;color:var(--ash);font-size:14px;line-height:1.7;">Estruturas para cada escala de evento. Segurança e acabamento impecável, do menor festival ao show de grande porte.</p>
       </div>
       <div class="solutions-grid">
 
         <div class="solution-card fade-up">
-          <img class="sol-ph" src="PalcoHoriFolia.jpeg" alt="VOLTA PRA FAZER O SEO">
+          <img class="sol-ph" src="PalcoHoriFolia.jpeg" alt="Estrutura de palco montada para evento">
           <div class="sol-content">
             <span class="sol-icon">🎪</span>
             <div class="sol-title">Palcos e<br/>Praticáveis</div>
-            <div class="sol-desc">Diferentes tamanhos e capacidades de carga. Montagem rápida e homologada por engenheiro.</div>
-            <a href="nv/palcos.html" class="sol-link">Ver detalhes <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            <div class="sol-desc">Diferentes tamanhos e capacidades de carga. Montagem eficiente, planejada para cada evento.</div>
+            <a href="palcos.html" class="sol-link">Ver detalhes <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
           </div>
         </div>
 
         <div class="solution-card fade-up delay-1">
-          <img class="sol-ph" src="Coberturas.png" alt="VOLTA PRA FAZER O SEO">
+          <img class="sol-ph" src="Coberturas.svg" alt="Cobertura para eventos">
           <div class="sol-content">
             <span class="sol-icon">⛺</span>
             <div class="sol-title">Toldos e<br/>Coberturas</div>
             <div class="sol-desc">Cristal, piramidal ou sob medida. Proteção total com estética que valoriza seu evento.</div>
-            <a href="nv/tendas.html" class="sol-link">Ver detalhes <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            <a href="tendas.html" class="sol-link">Ver detalhes <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
           </div>
         </div>
 
         <div class="solution-card fade-up delay-2">
-          <img class="sol-ph" src="arquibancadas.jpeg" alt="VOLTA PRA FAZER O SEO">
+          <img class="sol-ph" src="arquibancadas.jpeg" alt="Arquibancada para público de eventos">
           <div class="sol-content">
             <span class="sol-icon">🏟️</span>
             <div class="sol-title">Arquiban&shy;cadas</div>
-            <div class="sol-desc">Foco em normas de segurança e visibilidade. Estrutura certificada para públicos de todos os tamanhos.</div>
-            <a href="nv/arquibancadas.html" class="sol-link">Ver detalhes <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            <div class="sol-desc">Foco em normas de segurança e visibilidade. Soluções para espaços e públicos de diferentes tamanhos.</div>
+            <a href="arquibancadas.html" class="sol-link">Ver detalhes <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
           </div>
         </div>
 
         <div class="solution-card fade-up delay-3">
-          <img class="sol-ph" src="fechamento.jpeg" alt="VOLTA PRA FAZER O SEO">
+          <img class="sol-ph" src="fechamento.jpeg" alt="Grades de fechamento para evento">
           <div class="sol-content">
             <span class="sol-icon">🔒</span>
             <div class="sol-title">Grades e<br/>Fechamentos</div>
             <div class="sol-desc">Organização de fluxo e contenção de público. Grades metálicas robustas para qualquer configuração.</div>
-            <a href="nv/grades.html" class="sol-link">Ver detalhes <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+            <a href="grades.html" class="sol-link">Ver detalhes <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
           </div>
         </div>
 
@@ -1086,31 +1107,19 @@
   <section id="portfolio">
     <div class="container">
       <div class="port-header">
-        <div class="badge">Autoridade e Resultados</div>
         <h2 class="section-title">Portfólio de <span class="amber">Eventos</span></h2>
-        <p>Veja quem já confiou na nossa estrutura para realizar eventos memoráveis.</p>
-      </div>
-
-      <!-- LOGOS -->
-      <div class="logos-strip fade-up">
-        <img class="logo-box" src="logosclientes/PrefeituraDeHorizonteLogo.png" alt="VOLTA PRA FAZER SEOOO">
-        <img class="logo-box" src="logosclientes/PrefeituraDeBeberibeLogo.png" alt="VOLTA PRA FAZER SEOOO">
-        <img class="logo-box" src="logosclientes/BloquinhoGoxtosoLogo.png" alt="VOLTA PRA FAZER SEOOO">
-        <img class="logo-box" src="logosclientes/SescLogo.png" alt="VOLTA PRA FAZER SEOOO">
-        <img class="logo-box" src="logosclientes/RivieraBeachCLubLogo.png" alt="VOLTA PRA FAZER SEOOO">
-
-        
+        <p>Conheça um pouco dos eventos que ganharam forma com nossas estruturas.</p>
       </div>
 
       <!-- GALLERY -->
       <div class="gallery-grid fade-up">
 
-        <img class="g-item g1" src="img/BloquinhoGoxtoso.jpg" alt="VOLTA PRA FAZER SEOOO">
-        <img class="g-item g2" src="img/RivieraBeachClub.jpeg" alt="VOLTA PRA FAZER SEOOO">
-        <img class="g-item g3" src="img/arquibancada2.jpg" alt="VOLTA PRA FAZER SEOOO">
-        <img class="g-item g4" src="img/CorridaMariaMatosHorizonte.jpg" alt="VOLTA PRA FAZER SEOOO">
-        <img class="g-item g5" src="img/Painel.png" alt="VOLTA PRA FAZER SEOOO">
-        <img class="g-item g6" src="img/arquibancadas.jpeg" alt="VOLTA PRA FAZER SEOOO">
+        <img class="g-item g1" src="img/BloquinhoGoxtoso.jpg" alt="Evento com estrutura Cimar">
+        <img class="g-item g2" src="img/RivieraBeachClub.jpeg" alt="Espaço com infraestrutura para evento">
+        <img class="g-item g3" src="img/arquibancada2.jpg" alt="Arquibancada instalada em evento">
+        <img class="g-item g4" src="img/CorridaMariaMatosHorizonte.jpg" alt="Estrutura montada em corrida de rua">
+        <img class="g-item g5" src="img/Painel.png" alt="Estrutura para montagem de evento">
+        <img class="g-item g6" src="img/arquibancadas.jpeg" alt="Arquibancadas em evento">
         
 
       </div>
@@ -1124,7 +1133,6 @@
     <div class="container">
       <div class="regional-inner">
         <div>
-          <div class="badge">Onde atuamos</div>
           <h2 class="section-title">Cobertura em Toda <span class="amber">Região Metropolitana</span></h2>
           <p style="color:var(--ash);margin-top:20px;font-size:15px;line-height:1.7;max-width:460px;">
             Atendemos eventos em <strong style="color:var(--white)">Fortaleza</strong> e toda a região, levando infraestrutura de ponta para shows, feiras agropecuárias, eventos corporativos, festas particulares e festivais de todos os portes.
@@ -1151,7 +1159,6 @@
   <section id="cta-banner">
     <div class="container">
       <div class="cta-inner fade-up">
-        <div class="badge">Pronto para começar?</div>
         <h2 class="cta-title">Vamos Montar o<br/>Seu Próximo <span class="amber">Evento?</span></h2>
         <p class="cta-sub">Entre em contato agora e receba um orçamento personalizado em minutos.</p>
         <div class="cta-btns">
@@ -1159,7 +1166,7 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             Falar no WhatsApp Agora
           </a>
-          <a href="mailto:contato@estruturapro.com.br" class="btn btn-outline" style="font-size:16px;padding:20px 40px;">
+          <a href="mailto:contato@cimareventos.com.br" class="btn btn-outline" style="font-size:16px;padding:20px 40px;">
             ✉️ Enviar E-mail
           </a>
         </div>
@@ -1173,12 +1180,9 @@
       <div class="footer-grid">
 
         <div>
-          <div class="footer-logo">Estrutura<span style="color:var(--amber)">Pro</span></div>
+          <div class="footer-logo"><img class="footer-logo-image" src="img/logo-cimar-fundo-claro.svg" alt="Cimar Eventos"></div>
           <p class="footer-tagline">Infraestrutura profissional para eventos de qualquer porte. Segurança, pontualidade e estruturas modernas da montagem ao desmonte.</p>
           <div class="social-links">
-            <a href="#" class="social-btn" title="Instagram">📸</a>
-            <a href="#" class="social-btn" title="Facebook">👤</a>
-            <a href="#" class="social-btn" title="YouTube">▶️</a>
             <a href="https://wa.me/5585981488448?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site!%20%0AGostaria%20de%20fazer%20um%20or%C3%A7amento!" class="social-btn" title="WhatsApp">💬</a>
           </div>
         </div>
@@ -1196,11 +1200,11 @@
         <div class="footer-col">
           <h4>Estruturas</h4>
           <ul>
-            <li><a href="#">Palcos e Praticáveis</a></li>
-            <li><a href="#">Toldos e Coberturas</a></li>
-            <li><a href="#">Arquibancadas</a></li>
-            <li><a href="#">Grades e Fechamentos</a></li>
-            <li><a href="#">Outros Equipamentos</a></li>
+            <li><a href="palcos.html">Palcos e Praticáveis</a></li>
+            <li><a href="tendas.html">Toldos e Coberturas</a></li>
+            <li><a href="arquibancadas.html">Arquibancadas</a></li>
+            <li><a href="grades.html">Grades e Fechamentos</a></li>
+            <li><a href="#solutions">Outros Equipamentos</a></li>
           </ul>
         </div>
 
@@ -1210,16 +1214,15 @@
             <span class="contact-icon">📞</span>
             <div>
               <a href="tel:+5585981488448">(85) 98148-8448</a><br/>
-              <a href="https://wa.me/5585981488448?text=Ol%C3%A1%2C%20vim%20atrav%C3%A9s%20do%20site!%20%0AGostaria%20de%20fazer%20um%20or%C3%A7amento!">(85) 98148-8448 (WhatsApp)</a>
             </div>
           </div>
           <div class="contact-item">
             <span class="contact-icon">✉️</span>
-            <a href="mailto:contato@estruturapro.com.br">contato@estruturapro.com.br</a>
+            <a href="mailto:contato@cimareventos.com.br">contato@cimareventos.com.br</a>
           </div>
           <div class="contact-item">
             <span class="contact-icon">📍</span>
-            <span>Rua Exemplo, 123 — Bairro<br/>[Cidade] — [Estado]</span>
+            <span>Fortaleza — Ceará</span>
           </div>
           <div class="contact-item">
             <span class="contact-icon">🕐</span>
@@ -1230,7 +1233,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>© 2025 EstruturaPro. Todos os direitos reservados.</p>
+        <p>© 2026 Cimar Eventos. Todos os direitos reservados.</p>
         <p>Feito com 🎪 para quem faz eventos acontecerem.</p>
       </div>
     </div>
@@ -1255,6 +1258,7 @@
     hamburger.addEventListener('click', () => {
       const isOpen = mobileMenu.classList.toggle('open');
       hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', String(isOpen));
       document.body.style.overflow = isOpen ? 'hidden' : '';
     });
     // Fecha ao clicar em um link do menu
@@ -1262,9 +1266,69 @@
       link.addEventListener('click', () => {
         mobileMenu.classList.remove('open');
         hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
         document.body.style.overflow = '';
       });
     });
+
+
+    // Hero: carrossel automático com navegação por setas, indicadores e teclado.
+    (() => {
+      const gallery = document.getElementById('heroCarousel');
+      if (!gallery) return;
+      const slides = [...gallery.querySelectorAll('[data-slide]')];
+      const dots = [...document.querySelectorAll('#heroDots button')];
+      const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let current = 0;
+      let intervalId = null;
+      const positions = ['is-active', 'is-next', 'is-far', 'is-prev'];
+
+      function show(index) {
+        current = (index + slides.length) % slides.length;
+        slides.forEach((slide, i) => {
+          slide.classList.remove(...positions);
+          slide.classList.add(positions[(i - current + slides.length) % slides.length]);
+          slide.setAttribute('aria-hidden', i === current ? 'false' : 'true');
+        });
+        dots.forEach((dot, i) => {
+          const active = i === current;
+          dot.classList.toggle('is-current', active);
+          if (active) dot.setAttribute('aria-current', 'true');
+          else dot.removeAttribute('aria-current');
+        });
+      }
+      function pause() { if (intervalId !== null) { clearInterval(intervalId); intervalId = null; } }
+      function play() {
+        pause();
+        if (!reducedMotion && !document.hidden) intervalId = setInterval(() => show(current + 1), 4800);
+      }
+      function move(amount) { show(current + amount); play(); }
+      document.getElementById('heroPrev').addEventListener('click', () => move(-1));
+      document.getElementById('heroNext').addEventListener('click', () => move(1));
+      dots.forEach((dot, i) => dot.addEventListener('click', () => { show(i); play(); }));
+      gallery.addEventListener('mouseenter', pause);
+      gallery.addEventListener('mouseleave', play);
+      gallery.addEventListener('focusin', pause);
+      gallery.addEventListener('focusout', event => { if (!gallery.contains(event.relatedTarget)) play(); });
+      gallery.addEventListener('keydown', event => {
+        if (event.key === 'ArrowLeft') { event.preventDefault(); move(-1); }
+        if (event.key === 'ArrowRight') { event.preventDefault(); move(1); }
+      });
+      document.addEventListener('visibilitychange', () => { if (document.hidden) pause(); else play(); });
+      show(0);
+      play();
+
+      // Keep the contact shortcut beside the gallery on mobile, away from CTAs.
+      const visual = gallery.parentElement;
+      const contact = document.querySelector('.wha-float');
+      if (contact) {
+        visual.appendChild(contact);
+        contact.classList.add('hero-contact');
+        new IntersectionObserver(([entry]) => {
+          contact.classList.toggle('is-past-hero', !entry.isIntersecting);
+        }).observe(document.getElementById('hero'));
+      }
+    })();
 
     // Fade-up intersection observer
     const observer = new IntersectionObserver((entries) => {

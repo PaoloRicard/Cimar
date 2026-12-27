@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/nv", "destination": "/", "permanent": true },
+    { "source": "/nv/index.html", "destination": "/", "permanent": true },
+    { "source": "/nv/:path*", "destination": "/:path*", "permanent": true }
+  ]
+}
